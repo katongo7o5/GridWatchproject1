@@ -1,0 +1,175 @@
+[{
+  "_id": {
+    "$oid": "6b0560ab73c4cc5045622051"
+  },
+  "outage_id": "GW001",
+  "location": "Ndola",
+  "area": "Kansenshi",
+  "cause": "Power line fault",
+  "status": "Resolved",
+  "reported_by": "Howard",
+  "reported_at": {
+    "$date": "2026-11-24T07:59:25.970Z"
+  },
+  "description": "Electricity interruption in Kansenshi"
+},
+{
+  "_id": {
+    "$oid": "6b05806b70f7a4c64cb982e3"
+  },
+  "outage_id": "HW333",
+  "location": "lusaka",
+  "area": "mandevu",
+  "cause": "transformer failure",
+  "status": "Resolved",
+  "reported_by": "John",
+  "reported_at": {
+    "$date": "2026-11-25T13:19:35.077Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b05806b70f7a4c64cb982e4"
+  },
+  "location": "lusaka",
+  "area": "lilanda",
+  "cause": "power line fault",
+  "status": "Unresolved",
+  "reported_by": "Howard",
+  "outage_id": "H300",
+  "reported_at": {
+    "$date": "2026-11-25T21:06:22.227Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b061c21d7bd3ecadfae9a96"
+  },
+  "outage_id": "HE223",
+  "location": "lusaka",
+  "area": "matero",
+  "cause": "Transformer failure",
+  "status": "Resolved",
+  "reported_by": "Mary",
+  "reported_at": {
+    "$date": "2026-11-24T23:22:09.840Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b062981d7bd3ecadfae9a99"
+  },
+  "outage_id": "TR100",
+  "location": "kitwe",
+  "area": "Riverside",
+  "cause": "power line fault",
+  "status": "Unresolved",
+  "reported_by": "John",
+  "reported_at": {
+    "$date": "2026-11-25T00:19:13.661Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b062981d7bd3ecadfae9a9a"
+  },
+  "outage_id": "TR123",
+  "location": "kitwe",
+  "area": "ndeke",
+  "cause": "transformer failure",
+  "status": "Unresolved",
+  "reported_by": "Howard",
+  "reported_at": {
+    "$date": "2026-11-25T00:19:13.661Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b062981d7bd3ecadfae9a9b"
+  },
+  "outage_id": "GW214",
+  "location": "Ndola",
+  "area": "chifubu",
+  "cause": "Transformer failure",
+  "status": "Unresolved",
+  "reported_by": "Mary",
+  "reported_at": {
+    "$date": "2026-11-25T00:19:13.661Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b062981d7bd3ecadfae9a9c"
+  },
+  "outage_id": "HE442",
+  "location": "lusaka",
+  "area": "roma park",
+  "cause": "scheduled maintenance",
+  "status": "Resolved",
+  "reported_by": "John",
+  "reported_at": {
+    "$date": "2026-11-25T00:19:13.661Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b062981d7bd3ecadfae9a9d"
+  },
+  "outage_id": "HE581",
+  "location": "lusaka",
+  "area": "garden",
+  "cause": "scheduled maintenance",
+  "status": "Unresolved",
+  "reported_by": "John",
+  "reported_at": {
+    "$date": "2026-11-25T00:19:13.661Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b074fac6a22b8167108876b"
+  },
+  "outage_id": "HW11",
+  "location": "lusaka",
+  "area": "6 miles",
+  "cause": "scheduled maintenace",
+  "status": "Unresoved",
+  "reported_by": "Howard",
+  "reported_at": {
+    "$date": "2026-11-25T21:14:20.327Z"
+  }
+},
+{
+  "0": {},
+  "_id": {
+    "$oid": "6b0829db6a22b8167108876c"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b082d9f6a22b8167108876e"
+  },
+  "outage_id": "HW223",
+  "location": "lusaka",
+  "area": "sos",
+  "cause": "Transformer failure",
+  "status": "Pending",
+  "reported_by": "Kodak",
+  "reported_at": {
+    "$date": "2026-11-26T13:01:19.204Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0832e46a22b8167108876f"
+  },
+  "outage_id": "HW111",
+  "location": "lusaka",
+  "area": "18 miles",
+  "cause": "scheduled maintenance",
+  "status": "Pending",
+  "reported_by": "Kodak",
+  "reported_at": {
+    "$date": "2026-11-26T13:23:48.331Z"
+  }
+}]

@@ -1,7 +1,7 @@
-# GridWatch — BIT3360: Advanced Databases Project
+# GridWatch
 
 **Institution:** Zambia University College of Technology  
-**Course:** BIT3360: Advanced Databases  
+**Course:**  Advanced Databases  
 
 ## Group Members
 * Katongo Mulenga — `2300061`

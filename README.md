@@ -17,9 +17,7 @@ GridWatch is a database-driven prototype designed to manage, monitor, and query 
 * `sample_data/` — Sample JSON datasets exported from the database tables.
 * `src/` — Application prototype source code connecting to the database.
 
-## Tech Stack
-* **Database:** MySQL / PostgreSQL *(keep the one you used)*
-* **Application:** Python 3
+
 
 ## Setup & How to Run
 1. **Create the Database:** Run the scripts inside `database/` in your database client to create the documents and load sample records.
